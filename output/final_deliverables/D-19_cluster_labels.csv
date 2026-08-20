@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+ABB,0,Distressed or Turnaround,0.552151
+ADANIENSOL,0,Distressed or Turnaround,0.751858
+AMBUJACEM,0,Distressed or Turnaround,0.887468
+APOLLOHOSP,0,Distressed or Turnaround,0.564328
+ASIANPAINT,0,Distressed or Turnaround,0.371784
+BAJAJ-AUTO,0,Distressed or Turnaround,0.422471
+BANKBARODA,0,Distressed or Turnaround,1.296988
+BEL,0,Distressed or Turnaround,0.292295
+BHEL,0,Distressed or Turnaround,1.331572
+BOSCHLTD,0,Distressed or Turnaround,0.66532
+BPCL,0,Distressed or Turnaround,0.930714
+BRITANNIA,0,Distressed or Turnaround,1.382724
+DABUR,0,Distressed or Turnaround,0.662564
+DIVISLAB,0,Distressed or Turnaround,0.642849
+DLF,0,Distressed or Turnaround,1.226672
+DRREDDY,0,Distressed or Turnaround,1.050693
+EICHERMOT,0,Distressed or Turnaround,0.644914
+GAIL,0,Distressed or Turnaround,0.667504
+GODREJCP,0,Distressed or Turnaround,0.947915
+HAL,0,Distressed or Turnaround,0.63593
+HCLTECH,0,Distressed or Turnaround,0.373991
+INDUSINDBK,0,Distressed or Turnaround,0.772298
+INFY,0,Distressed or Turnaround,0.37253
+IOC,0,Distressed or Turnaround,0.718395
+IRCTC,0,Distressed or Turnaround,1.126097
+ITC,0,Distressed or Turnaround,0.63802
+JINDALSTEL,0,Distressed or Turnaround,0.856502
+JSWENERGY,0,Distressed or Turnaround,1.230249
+LICI,0,Distressed or Turnaround,1.781223
+LT,0,Distressed or Turnaround,0.3651
+M&M,0,Distressed or Turnaround,0.68153
+MARUTI,0,Distressed or Turnaround,0.705795
+MOTHERSON,0,Distressed or Turnaround,0.682918
+NESTLEIND,0,Distressed or Turnaround,0.283561
+NHPC,0,Distressed or Turnaround,2.073262
+NTPC,0,Distressed or Turnaround,0.349628
+ONGC,0,Distressed or Turnaround,0.346323
+PFC,0,Distressed or Turnaround,0.81886
+PIDILITIND,0,Distressed or Turnaround,0.535586
+RELIANCE,0,Distressed or Turnaround,1.268109
+SBIN,0,Distressed or Turnaround,1.399564
+SHREECEM,0,Distressed or Turnaround,0.119697
+SIEMENS,0,Distressed or Turnaround,1.265347
+SUNPHARMA,0,Distressed or Turnaround,0.973229
+TATACONSUM,0,Distressed or Turnaround,1.333915
+TATAMOTORS,0,Distressed or Turnaround,1.369089
+TATASTEEL,0,Distressed or Turnaround,0.543413
+TCS,0,Distressed or Turnaround,0.211715
+TECHM,0,Distressed or Turnaround,0.535717
+TORNTPHARM,0,Distressed or Turnaround,0.557362
+ADANIPORTS,1,Defensive Quality,1.311367
+BHARTIARTL,1,Defensive Quality,1.457868
+COALINDIA,1,Defensive Quality,0.880883
+HEROMOTOCO,1,Defensive Quality,1.024903
+HINDALCO,1,Defensive Quality,0.445292
+HINDUNILVR,1,Defensive Quality,0.499506
+ICICIBANK,1,Defensive Quality,0.963786
+ICICIGI,1,Defensive Quality,0.596401
+INDIGO,1,Defensive Quality,1.590173
+IRFC,1,Defensive Quality,1.035761
+JIOFIN,1,Defensive Quality,0.817755
+KOTAKBANK,1,Defensive Quality,0.596929
+POWERGRID,1,Defensive Quality,1.46609
+RECLTD,1,Defensive Quality,0.974586
+ADANIENT,2,Value Cyclicals,0.398466
+ADANIPOWER,2,Value Cyclicals,1.157116
+ATGL,2,Value Cyclicals,0.403493
+AXISBANK,2,Value Cyclicals,1.608998
+BAJAJFINSV,2,Value Cyclicals,0.545939
+BAJFINANCE,2,Value Cyclicals,0.342532
+CANBK,2,Value Cyclicals,0.686683
+CHOLAFIN,2,Value Cyclicals,0.355899
+DMART,2,Value Cyclicals,0.859557
+GRASIM,2,Value Cyclicals,0.710703
+HAVELLS,2,Value Cyclicals,0.723955
+JSWSTEEL,2,Value Cyclicals,0.445329
+LTIM,2,Value Cyclicals,1.413295
+NAUKRI,2,Value Cyclicals,0.693255
+PNB,2,Value Cyclicals,0.833026
+SBILIFE,2,Value Cyclicals,1.377723
+SHRIRAMFIN,2,Value Cyclicals,0.2724
+TATAPOWER,2,Value Cyclicals,0.447481
+TITAN,2,Value Cyclicals,0.900506
+TRENT,2,Value Cyclicals,2.598607
+TVSMOTOR,2,Value Cyclicals,0.40515
+ADANIGREEN,3,Emerging Growth,0.784346
+BAJAJHLDNG,3,Emerging Growth,0.679914
+HDFCBANK,3,Emerging Growth,1.371626
+HDFCLIFE,3,Emerging Growth,0.98299
+ICICIPRULI,3,Emerging Growth,1.732407
+CIPLA,4,High-Quality Compounders,1.493757
+LODHA,4,High-Quality Compounders,1.493757

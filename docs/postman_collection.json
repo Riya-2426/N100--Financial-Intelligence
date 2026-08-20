@@ -1,0 +1,519 @@
+{
+  "info": {
+    "_postman_id": "n100-financial-intelligence-api",
+    "name": "N100 Financial Intelligence API",
+    "description": "REST API for Nifty 100 financial analytics",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Root",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "health"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Companies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies"
+          ],
+          "query": [
+            {
+              "key": "sector",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "market_cap_category",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "search",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Profile",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Profit Loss",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/pl",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "pl"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ],
+          "query": [
+            {
+              "key": "from_year",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "to_year",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Balance Sheet",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/bs",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "bs"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ],
+          "query": [
+            {
+              "key": "from_year",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "to_year",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Cashflow",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/cashflow",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "cashflow"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ],
+          "query": [
+            {
+              "key": "from_year",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "to_year",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Ratios",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/ratios",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "ratios"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ],
+          "query": [
+            {
+              "key": "year",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Tearsheet",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/tearsheet",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "tearsheet"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Screener",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/screener",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "screener"
+          ],
+          "query": [
+            {
+              "key": "min_roe",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "max_de",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "min_fcf",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "sector",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "min_rev_cagr_5yr",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "min_pat_cagr_5yr",
+              "value": "",
+              "description": ""
+            },
+            {
+              "key": "max_pe",
+              "value": "",
+              "description": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Sectors",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/sectors",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "sectors"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Sector Companies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/sectors/{{sector}}/companies",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "sectors",
+            "{{sector}}",
+            "companies"
+          ],
+          "variable": [
+            {
+              "key": "sector",
+              "value": "sector"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Peer Group",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/peers/{{group_name}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "peers",
+            "{{group_name}}"
+          ],
+          "variable": [
+            {
+              "key": "group_name",
+              "value": "group_name"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Market Cap History",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/market-cap/{{ticker}}",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "market-cap",
+            "{{ticker}}"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Portfolio Stats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/portfolio/stats",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "portfolio",
+            "stats"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Company Documents",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/companies/{{ticker}}/documents",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8000",
+          "path": [
+            "api",
+            "v1",
+            "companies",
+            "{{ticker}}",
+            "documents"
+          ],
+          "variable": [
+            {
+              "key": "ticker",
+              "value": "ticker"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

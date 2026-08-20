@@ -1,0 +1,1823 @@
+rule_id,severity,table,row_identifier,message
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,ASIANPAINT | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,POWERGRID | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,balancesheet,TECHM | Sep 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,ABB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,cashflow,BAJAJ-AUTO | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | TTM,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,profitandloss,ADANIPORTS | TTM,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,documents,HAL | 2011,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,documents,HAL | 2011,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ABB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ADANIPORTS | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,ASIANPAINT | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,BAJAJ-AUTO | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,PNB | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,POWERGRID | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2013,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2014,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2015,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2016,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2017,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2018,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2019,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2020,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2021,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2022,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2023,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2024,"Duplicate (company_id, year)"
+DQ-02,CRITICAL,financial_ratios,TECHM | Mar 2024,"Duplicate (company_id, year)"
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,balancesheet,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,AGTL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,cashflow,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,profitandloss,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,analysis,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,analysis,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,analysis,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,analysis,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,UNITDSPR,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VBL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,VEDL,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZOMATO,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,documents,ZYDUSLIFE,Foreign key not found in companies table
+DQ-03,CRITICAL,prosandcons,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,prosandcons,WIPRO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,ULTRACEMCO,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-03,CRITICAL,financial_ratios,UNIONBANK,Foreign key not found in companies table
+DQ-05,WARNING,profitandloss,ADANIENSOL | Mar 2024,"Expected OPM 34.39%, Found 30.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2013,"Expected OPM 30.58%, Found 1353.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2014,"Expected OPM 31.47%, Found 2307.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2015,"Expected OPM 31.36%, Found 3097.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2016,"Expected OPM 32.61%, Found 3466.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2017,"Expected OPM 53.45%, Found -5715.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2018,"Expected OPM 63.12%, Found -10277.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2019,"Expected OPM 49.39%, Found -5447.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2020,"Expected OPM 55.98%, Found -9859.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2021,"Expected OPM 50.12%, Found -2510.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2022,"Expected OPM 44.47%, Found 3170.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2023,"Expected OPM 34.16%, Found 13857.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | Mar 2024,"Expected OPM 34.69%, Found 11952.0%"
+DQ-05,WARNING,profitandloss,AXISBANK | TTM,"Expected OPM 36.94%, Found 9061.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2015,"Expected OPM 32.49%, Found 1367.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2016,"Expected OPM 32.25%, Found 1986.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2017,"Expected OPM 32.60%, Found 2867.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2018,"Expected OPM 32.28%, Found 3935.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2019,"Expected OPM 29.50%, Found 6310.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2020,"Expected OPM 34.73%, Found 7608.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2021,"Expected OPM 40.64%, Found 6314.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2022,"Expected OPM 37.55%, Found 9906.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2023,"Expected OPM 30.65%, Found 16018.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | Mar 2024,"Expected OPM 29.29%, Found 19987.0%"
+DQ-05,WARNING,profitandloss,BAJFINANCE | TTM,"Expected OPM 30.42%, Found 21417.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2013,"Expected OPM 30.05%, Found 1006.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2014,"Expected OPM 29.78%, Found 809.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2015,"Expected OPM 29.98%, Found 902.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2016,"Expected OPM 55.44%, Found -11700.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2017,"Expected OPM 43.28%, Found -4372.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2018,"Expected OPM 56.65%, Found -9197.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2019,"Expected OPM 48.79%, Found -5414.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2020,"Expected OPM 51.44%, Found -11728.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2021,"Expected OPM 51.23%, Found -6957.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2022,"Expected OPM 51.12%, Found -2948.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2023,"Expected OPM 40.45%, Found 6329.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | Mar 2024,"Expected OPM 37.49%, Found 4102.0%"
+DQ-05,WARNING,profitandloss,BANKBARODA | TTM,"Expected OPM 37.42%, Found 3526.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2013,"Expected OPM 21.18%, Found 655.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2014,"Expected OPM 24.35%, Found -672.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2015,"Expected OPM 23.51%, Found -621.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2016,"Expected OPM 40.38%, Found -8008.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2017,"Expected OPM 37.85%, Found -5775.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2018,"Expected OPM 61.87%, Found -13350.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2019,"Expected OPM 56.73%, Found -11590.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2020,"Expected OPM 53.88%, Found -12867.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2021,"Expected OPM 61.83%, Found -18367.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2022,"Expected OPM 58.39%, Found -13657.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2023,"Expected OPM 49.80%, Found -9877.0%"
+DQ-05,WARNING,profitandloss,CANBK | Mar 2024,"Expected OPM 41.75%, Found -7745.0%"
+DQ-05,WARNING,profitandloss,CANBK | TTM,"Expected OPM 40.23%, Found -8985.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2013,"Expected OPM 26.77%, Found 472.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2014,"Expected OPM 28.42%, Found 578.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2015,"Expected OPM 28.56%, Found 696.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2016,"Expected OPM 30.04%, Found 899.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2017,"Expected OPM 28.16%, Found 1143.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2018,"Expected OPM 26.10%, Found 1451.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2019,"Expected OPM 22.96%, Found 1888.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2020,"Expected OPM 27.79%, Found 1699.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2021,"Expected OPM 30.40%, Found 2094.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2022,"Expected OPM 28.83%, Found 2924.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2023,"Expected OPM 28.10%, Found 3515.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | Mar 2024,"Expected OPM 28.10%, Found 4548.0%"
+DQ-05,WARNING,profitandloss,CHOLAFIN | TTM,"Expected OPM 28.67%, Found 5175.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2013,"Expected OPM 73.26%, Found 2214.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2014,"Expected OPM 78.90%, Found 2147.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2015,"Expected OPM 80.94%, Found 2163.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2016,"Expected OPM 82.02%, Found 2480.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2017,"Expected OPM 82.66%, Found 2496.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2018,"Expected OPM 81.35%, Found 2826.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2019,"Expected OPM 81.07%, Found 3097.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2020,"Expected OPM 81.29%, Found 3206.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2021,"Expected OPM 77.80%, Found 4252.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2022,"Expected OPM 79.08%, Found 4553.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2023,"Expected OPM 77.91%, Found 5027.0%"
+DQ-05,WARNING,profitandloss,CIPLA | Mar 2024,"Expected OPM 75.59%, Found 6291.0%"
+DQ-05,WARNING,profitandloss,CIPLA | TTM,"Expected OPM 74.40%, Found 6906.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2013,"Expected OPM 73.52%, Found 18087.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2014,"Expected OPM 74.84%, Found 17766.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2015,"Expected OPM 76.60%, Found 17343.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2016,"Expected OPM 75.96%, Found 18714.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2017,"Expected OPM 84.07%, Found 12448.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2018,"Expected OPM 89.10%, Found 9288.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2019,"Expected OPM 74.89%, Found 25007.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2020,"Expected OPM 77.54%, Found 21581.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2021,"Expected OPM 79.31%, Found 18628.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2022,"Expected OPM 77.47%, Found 24721.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2023,"Expected OPM 68.01%, Found 44232.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | Mar 2024,"Expected OPM 66.29%, Found 47971.0%"
+DQ-05,WARNING,profitandloss,COALINDIA | TTM,"Expected OPM 66.78%, Found 46610.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2013,"Expected OPM 35.22%, Found 3534.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2014,"Expected OPM 31.74%, Found 5602.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2015,"Expected OPM 31.90%, Found 7214.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2016,"Expected OPM 31.75%, Found 9037.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2017,"Expected OPM 32.56%, Found 11374.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2018,"Expected OPM 34.63%, Found 13374.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2019,"Expected OPM 33.15%, Found 16592.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2020,"Expected OPM 37.20%, Found 14593.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2021,"Expected OPM 40.81%, Found 16848.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2022,"Expected OPM 41.61%, Found 20795.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2023,"Expected OPM 36.92%, Found 29932.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | Mar 2024,"Expected OPM 61.41%, Found -44685.0%"
+DQ-05,WARNING,profitandloss,HDFCBANK | TTM,"Expected OPM 62.61%, Found -57587.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2013,"Expected OPM 96.27%, Found 525.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2014,"Expected OPM 96.48%, Found 605.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2015,"Expected OPM 96.79%, Found 874.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2016,"Expected OPM 94.74%, Found 953.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2017,"Expected OPM 96.83%, Found 972.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2018,"Expected OPM 96.67%, Found 1074.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2019,"Expected OPM 96.87%, Found 1215.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2020,"Expected OPM 96.12%, Found 1141.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2021,"Expected OPM 98.27%, Found 1235.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2022,"Expected OPM 98.84%, Found 778.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2023,"Expected OPM 99.89%, Found 80.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | Mar 2024,"Expected OPM 99.48%, Found 531.0%"
+DQ-05,WARNING,profitandloss,HDFCLIFE | TTM,"Expected OPM 99.28%, Found 725.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2014,"Expected OPM 85.94%, Found 3553.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2015,"Expected OPM 87.22%, Found 3520.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2016,"Expected OPM 84.45%, Found 4424.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2017,"Expected OPM 83.97%, Found 4585.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2018,"Expected OPM 83.57%, Found 5334.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2019,"Expected OPM 85.21%, Found 5025.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2020,"Expected OPM 86.09%, Found 4070.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2021,"Expected OPM 86.90%, Found 4058.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2022,"Expected OPM 88.98%, Found 3256.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2023,"Expected OPM 88.00%, Found 4099.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | Mar 2024,"Expected OPM 86.15%, Found 5235.0%"
+DQ-05,WARNING,profitandloss,HEROMOTOCO | TTM,"Expected OPM 86.13%, Found 5561.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2013,"Expected OPM 90.40%, Found 7699.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2014,"Expected OPM 90.85%, Found 8024.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2015,"Expected OPM 91.52%, Found 8844.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2016,"Expected OPM 92.12%, Found 7778.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2017,"Expected OPM 87.71%, Found 12317.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2018,"Expected OPM 88.11%, Found 13695.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2019,"Expected OPM 88.12%, Found 15511.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2020,"Expected OPM 87.89%, Found 14306.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2021,"Expected OPM 86.70%, Found 17559.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2022,"Expected OPM 85.47%, Found 28347.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2023,"Expected OPM 89.85%, Found 22666.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | Mar 2024,"Expected OPM 88.95%, Found 23872.0%"
+DQ-05,WARNING,profitandloss,HINDALCO | TTM,"Expected OPM 87.53%, Found 27931.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2013,"Expected OPM 84.37%, Found 4220.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2014,"Expected OPM 83.72%, Found 4759.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2015,"Expected OPM 83.07%, Found 5412.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2016,"Expected OPM 81.64%, Found 5910.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2017,"Expected OPM 80.92%, Found 6328.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2018,"Expected OPM 78.90%, Found 7499.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2019,"Expected OPM 77.41%, Found 8880.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2020,"Expected OPM 75.21%, Found 9861.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2021,"Expected OPM 75.28%, Found 11626.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2022,"Expected OPM 75.49%, Found 12857.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2023,"Expected OPM 76.65%, Found 14147.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | Mar 2024,"Expected OPM 76.32%, Found 14659.0%"
+DQ-05,WARNING,profitandloss,HINDUNILVR | TTM,"Expected OPM 76.45%, Found 14759.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2013,"Expected OPM 70.59%, Found -15085.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2014,"Expected OPM 66.40%, Found -13084.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2015,"Expected OPM 70.53%, Found -16120.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2016,"Expected OPM 88.12%, Found -26955.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2017,"Expected OPM 104.76%, Found -37737.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2018,"Expected OPM 117.12%, Found -44906.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2019,"Expected OPM 116.38%, Found -50971.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2020,"Expected OPM 100.62%, Found -45190.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2021,"Expected OPM 102.41%, Found -44805.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2022,"Expected OPM 84.69%, Found -26558.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2023,"Expected OPM 72.57%, Found -17341.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | Mar 2024,"Expected OPM 62.41%, Found -14152.0%"
+DQ-05,WARNING,profitandloss,ICICIBANK | TTM,"Expected OPM 69.63%, Found -31575.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2013,"Expected OPM 104.46%, Found -178.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2014,"Expected OPM 105.19%, Found -225.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2015,"Expected OPM 105.24%, Found -221.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2016,"Expected OPM 87.34%, Found 764.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2017,"Expected OPM 87.78%, Found 919.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2018,"Expected OPM 103.79%, Found -262.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2019,"Expected OPM 85.05%, Found 1669.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2020,"Expected OPM 84.61%, Found 1772.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2021,"Expected OPM 82.97%, Found 2072.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2022,"Expected OPM 93.66%, Found 1016.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2023,"Expected OPM 92.93%, Found 1264.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | Mar 2024,"Expected OPM 87.42%, Found 2577.0%"
+DQ-05,WARNING,profitandloss,ICICIGI | TTM,"Expected OPM 85.57%, Found 3363.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2013,"Expected OPM 96.28%, Found 745.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2014,"Expected OPM 93.13%, Found 1504.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2015,"Expected OPM 95.20%, Found 1655.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2016,"Expected OPM 91.17%, Found 1842.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2017,"Expected OPM 95.22%, Found 1806.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2018,"Expected OPM 95.44%, Found 1771.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2019,"Expected OPM 98.70%, Found 541.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2020,"Expected OPM 101.52%, Found -319.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2021,"Expected OPM 100.47%, Found -390.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2022,"Expected OPM 103.40%, Found -2163.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2023,"Expected OPM 103.48%, Found -1757.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | Mar 2024,"Expected OPM 102.03%, Found -1829.0%"
+DQ-05,WARNING,profitandloss,ICICIPRULI | TTM,"Expected OPM 99.59%, Found 321.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2013,"Expected OPM 27.88%, Found 286.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2014,"Expected OPM 30.95%, Found 335.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2015,"Expected OPM 32.33%, Found 288.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2016,"Expected OPM 35.28%, Found 329.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2017,"Expected OPM 39.46%, Found 379.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2018,"Expected OPM 37.93%, Found 942.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2019,"Expected OPM 41.70%, Found -437.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2020,"Expected OPM 43.81%, Found -553.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2021,"Expected OPM 55.16%, Found -2469.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2022,"Expected OPM 51.39%, Found -839.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2023,"Expected OPM 42.69%, Found 2067.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | Mar 2024,"Expected OPM 38.55%, Found 2978.0%"
+DQ-05,WARNING,profitandloss,INDUSINDBK | TTM,"Expected OPM 41.03%, Found 1323.0%"
+DQ-05,WARNING,profitandloss,JIOFIN | Mar 2023,"Expected OPM 86.67%, Found 88.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2013,"Expected OPM 60.92%, Found -1789.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2014,"Expected OPM 58.84%, Found -1379.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2015,"Expected OPM 72.96%, Found -3366.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2016,"Expected OPM 56.57%, Found -2263.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2017,"Expected OPM 66.44%, Found -3965.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2018,"Expected OPM 66.87%, Found -4141.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2019,"Expected OPM 66.23%, Found -5114.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2020,"Expected OPM 67.45%, Found -5005.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2021,"Expected OPM 90.83%, Found -9958.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2022,"Expected OPM 90.98%, Found -8512.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2023,"Expected OPM 79.44%, Found -5746.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | Mar 2024,"Expected OPM 83.67%, Found -13382.0%"
+DQ-05,WARNING,profitandloss,KOTAKBANK | TTM,"Expected OPM 79.42%, Found -14146.0%"
+DQ-05,WARNING,profitandloss,SUNPHARMA | Mar 2024,"Expected OPM 26.84%, Found 28.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2013,"Expected OPM 90.71%, Found 855.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2014,"Expected OPM 96.11%, Found 433.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2015,"Expected OPM 86.33%, Found 1904.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2016,"Expected OPM 80.40%, Found 3164.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2017,"Expected OPM 88.06%, Found 2219.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2018,"Expected OPM 86.84%, Found 3030.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2019,"Expected OPM 100.53%, Found -151.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2020,"Expected OPM 88.62%, Found 4069.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2021,"Expected OPM 99.98%, Found 2.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2022,"Expected OPM 97.85%, Found 558.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2023,"Expected OPM 88.02%, Found 6521.0%"
+DQ-05,WARNING,profitandloss,INDIGO | Mar 2024,"Expected OPM 76.30%, Found 16331.0%"
+DQ-05,WARNING,profitandloss,INDIGO | TTM,"Expected OPM 79.20%, Found 15908.0%"
+DQ-06,WARNING,profitandloss,ADANIENSOL | Mar 2014,Sales should be positive. Found 0
+DQ-07,WARNING,cashflow,TVSMOTOR | Mar 2022,"Expected Net Cash Flow -128.0, Found 532.0"
+DQ-08,WARNING,profitandloss,ADANIENT | Mar 2014,Invalid Tax Percentage: -64.0%
+DQ-08,WARNING,profitandloss,ADANIGREEN | Mar 2017,Invalid Tax Percentage: -75.0%
+DQ-08,WARNING,profitandloss,ADANIGREEN | Mar 2018,Invalid Tax Percentage: -35.0%
+DQ-08,WARNING,profitandloss,ADANIGREEN | Mar 2019,Invalid Tax Percentage: -19.0%
+DQ-08,WARNING,profitandloss,ADANIPOWER | Mar 2014,Invalid Tax Percentage: -79.0%
+DQ-08,WARNING,profitandloss,ADANIPOWER | Mar 2016,Invalid Tax Percentage: -47.0%
+DQ-08,WARNING,profitandloss,ADANIPOWER | Mar 2017,Invalid Tax Percentage: -1.0%
+DQ-08,WARNING,profitandloss,ADANIPOWER | Mar 2023,Invalid Tax Percentage: -40.0%
+DQ-08,WARNING,profitandloss,AMBUJACEM | Dec 2018,Invalid Tax Percentage: -2.0%
+DQ-08,WARNING,profitandloss,AXISBANK | Mar 2018,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,BANKBARODA | Mar 2016,Invalid Tax Percentage: -19.0%
+DQ-08,WARNING,profitandloss,BANKBARODA | Mar 2018,Invalid Tax Percentage: -9.0%
+DQ-08,WARNING,profitandloss,BANKBARODA | Mar 2020,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,BHARTIARTL | Mar 2019,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,BHARTIARTL | Mar 2020,Invalid Tax Percentage: -28.0%
+DQ-08,WARNING,profitandloss,BHEL | Mar 2016,Invalid Tax Percentage: -39.0%
+DQ-08,WARNING,profitandloss,BHEL | Mar 2021,Invalid Tax Percentage: -25.0%
+DQ-08,WARNING,profitandloss,BHEL | Mar 2024,Invalid Tax Percentage: -16.0%
+DQ-08,WARNING,profitandloss,CANBK | Mar 2016,Invalid Tax Percentage: -13.0%
+DQ-08,WARNING,profitandloss,CANBK | Mar 2018,Invalid Tax Percentage: -36.0%
+DQ-08,WARNING,profitandloss,CANBK | Mar 2019,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,DLF | Mar 2014,Invalid Tax Percentage: -16.0%
+DQ-08,WARNING,profitandloss,DRREDDY | Mar 2020,Invalid Tax Percentage: -7.0%
+DQ-08,WARNING,profitandloss,GODREJCP | Mar 2019,Invalid Tax Percentage: -12.0%
+DQ-08,WARNING,profitandloss,GRASIM | Mar 2020,Invalid Tax Percentage: -1.0%
+DQ-08,WARNING,profitandloss,HDFCLIFE | Mar 2024,Invalid Tax Percentage: -61.0%
+DQ-08,WARNING,profitandloss,IOC | Mar 2020,Invalid Tax Percentage: -74.0%
+DQ-08,WARNING,profitandloss,JINDALSTEL | Mar 2015,Invalid Tax Percentage: -6.0%
+DQ-08,WARNING,profitandloss,JINDALSTEL | Mar 2016,Invalid Tax Percentage: -22.0%
+DQ-08,WARNING,profitandloss,JINDALSTEL | Mar 2017,Invalid Tax Percentage: -17.0%
+DQ-08,WARNING,profitandloss,JINDALSTEL | Mar 2018,Invalid Tax Percentage: -13.0%
+DQ-08,WARNING,profitandloss,JINDALSTEL | Mar 2019,Invalid Tax Percentage: -14.0%
+DQ-08,WARNING,profitandloss,JSWSTEEL | Mar 2016,Invalid Tax Percentage: -80.0%
+DQ-08,WARNING,profitandloss,JSWSTEEL | Mar 2020,Invalid Tax Percentage: -30.0%
+DQ-08,WARNING,profitandloss,LODHA | Mar 2021,Invalid Tax Percentage: -44.0%
+DQ-08,WARNING,profitandloss,LODHA | Mar 2023,Invalid Tax Percentage: -8.0%
+DQ-08,WARNING,profitandloss,MOTHERSON | Mar 2020,Invalid Tax Percentage: -5.0%
+DQ-08,WARNING,profitandloss,NHPC | Mar 2020,Invalid Tax Percentage: -2.0%
+DQ-08,WARNING,profitandloss,NHPC | Mar 2022,Invalid Tax Percentage: -17.0%
+DQ-08,WARNING,profitandloss,NTPC | Mar 2016,Invalid Tax Percentage: -2.0%
+DQ-08,WARNING,profitandloss,NTPC | Mar 2019,Invalid Tax Percentage: -25.0%
+DQ-08,WARNING,profitandloss,PNB | Mar 2016,Invalid Tax Percentage: -31.0%
+DQ-08,WARNING,profitandloss,PNB | Mar 2018,Invalid Tax Percentage: -37.0%
+DQ-08,WARNING,profitandloss,PNB | Mar 2019,Invalid Tax Percentage: -35.0%
+DQ-08,WARNING,profitandloss,POWERGRID | Mar 2019,Invalid Tax Percentage: -10.0%
+DQ-08,WARNING,profitandloss,SBIN | Mar 2018,Invalid Tax Percentage: -66.0%
+DQ-08,WARNING,profitandloss,SHREECEM | Jun 2015,Invalid Tax Percentage: -6.0%
+DQ-08,WARNING,profitandloss,TATAMOTORS | Mar 2019,Invalid Tax Percentage: -8.0%
+DQ-08,WARNING,profitandloss,TATAMOTORS | Mar 2024,Invalid Tax Percentage: -14.0%
+DQ-08,WARNING,profitandloss,TATASTEEL | Mar 2020,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,TRENT | Mar 2021,Invalid Tax Percentage: -12.0%
+DQ-08,WARNING,profitandloss,ULTRACEMCO | Mar 2020,Invalid Tax Percentage: -11.0%
+DQ-08,WARNING,profitandloss,UNIONBANK | Mar 2017,Invalid Tax Percentage: -58.0%
+DQ-08,WARNING,profitandloss,UNIONBANK | Mar 2018,Invalid Tax Percentage: -21.0%
+DQ-08,WARNING,profitandloss,UNIONBANK | Mar 2019,Invalid Tax Percentage: -25.0%
+DQ-08,WARNING,profitandloss,UNIONBANK | Mar 2020,Invalid Tax Percentage: -27.0%
+DQ-08,WARNING,profitandloss,UNIONBANK | Mar 2021,Invalid Tax Percentage: -22.0%
+DQ-08,WARNING,profitandloss,VBL | Dec 2012,Invalid Tax Percentage: -20.0%
+DQ-08,WARNING,profitandloss,VBL | Dec 2013,Invalid Tax Percentage: -11.0%
+DQ-08,WARNING,profitandloss,VEDL | Mar 2013,Invalid Tax Percentage: -25.0%
+DQ-08,WARNING,profitandloss,VEDL | Mar 2014,Invalid Tax Percentage: -9.0%
+DQ-08,WARNING,profitandloss,VEDL | Mar 2016,Invalid Tax Percentage: -37.0%
+DQ-08,WARNING,profitandloss,VEDL | Mar 2020,Invalid Tax Percentage: -43.0%
+DQ-08,WARNING,profitandloss,ZOMATO | Mar 2023,Invalid Tax Percentage: -4.0%
+DQ-08,WARNING,profitandloss,ZOMATO | Mar 2024,Invalid Tax Percentage: -21.0%
+DQ-08,WARNING,profitandloss,INDIGO | Mar 2019,Invalid Tax Percentage: -99.0%
+DQ-08,WARNING,profitandloss,INDIGO | Mar 2020,Invalid Tax Percentage: -10.0%
+DQ-08,WARNING,profitandloss,INDIGO | Mar 2024,Invalid Tax Percentage: -2.0%
+DQ-09,WARNING,profitandloss,AMBUJACEM | Dec 2020,Invalid Dividend Payout: 151.0%
+DQ-09,WARNING,profitandloss,BHARTIARTL | Mar 2018,Invalid Dividend Payout: 194.0%
+DQ-09,WARNING,profitandloss,BHARTIARTL | Mar 2019,Invalid Dividend Payout: 244.0%
+DQ-09,WARNING,profitandloss,BHARTIARTL | Mar 2020,Invalid Dividend Payout: -3.0%
+DQ-09,WARNING,profitandloss,BHEL | Mar 2016,Invalid Dividend Payout: -14.0%
+DQ-09,WARNING,profitandloss,BHEL | Mar 2018,Invalid Dividend Payout: 151.0%
+DQ-09,WARNING,profitandloss,BPCL | Mar 2020,Invalid Dividend Payout: 106.0%
+DQ-09,WARNING,profitandloss,BPCL | Mar 2021,Invalid Dividend Payout: 102.0%
+DQ-09,WARNING,profitandloss,BRITANNIA | Mar 2021,Invalid Dividend Payout: 204.0%
+DQ-09,WARNING,profitandloss,COALINDIA | Mar 2014,Invalid Dividend Payout: 121.0%
+DQ-09,WARNING,profitandloss,COALINDIA | Mar 2016,Invalid Dividend Payout: 121.0%
+DQ-09,WARNING,profitandloss,COALINDIA | Mar 2017,Invalid Dividend Payout: 133.0%
+DQ-09,WARNING,profitandloss,COALINDIA | Mar 2018,Invalid Dividend Payout: 146.0%
+DQ-09,WARNING,profitandloss,DLF | Mar 2016,Invalid Dividend Payout: 117.0%
+DQ-09,WARNING,profitandloss,DLF | Mar 2020,Invalid Dividend Payout: -85.0%
+DQ-09,WARNING,profitandloss,HINDALCO | Mar 2016,Invalid Dividend Payout: -82.0%
+DQ-09,WARNING,profitandloss,HINDUNILVR | Mar 2013,Invalid Dividend Payout: 104.0%
+DQ-09,WARNING,profitandloss,HINDUNILVR | Mar 2021,Invalid Dividend Payout: 119.0%
+DQ-09,WARNING,profitandloss,IOC | Mar 2020,Invalid Dividend Payout: -437.0%
+DQ-09,WARNING,profitandloss,ITC | Mar 2021,Invalid Dividend Payout: 101.0%
+DQ-09,WARNING,profitandloss,JSWSTEEL | Mar 2016,Invalid Dividend Payout: -67.0%
+DQ-09,WARNING,profitandloss,M&M | Mar 2020,Invalid Dividend Payout: 205.0%
+DQ-09,WARNING,profitandloss,NAUKRI | Mar 2015,Invalid Dividend Payout: 150.0%
+DQ-09,WARNING,profitandloss,NAUKRI | Mar 2017,Invalid Dividend Payout: -230.0%
+DQ-09,WARNING,profitandloss,NAUKRI | Mar 2020,Invalid Dividend Payout: -31.0%
+DQ-09,WARNING,profitandloss,NAUKRI | Mar 2023,Invalid Dividend Payout: -228.0%
+DQ-09,WARNING,profitandloss,NESTLEIND | Dec 2019,Invalid Dividend Payout: 168.0%
+DQ-09,WARNING,profitandloss,PNB | Mar 2016,Invalid Dividend Payout: -2.0%
+DQ-09,WARNING,profitandloss,SBIN | Mar 2017,Invalid Dividend Payout: 859.0%
+DQ-09,WARNING,profitandloss,TATACONSUM | Mar 2016,Invalid Dividend Payout: -999.0%
+DQ-09,WARNING,profitandloss,TATAPOWER | Mar 2013,Invalid Dividend Payout: -319.0%
+DQ-09,WARNING,profitandloss,TATAPOWER | Mar 2014,Invalid Dividend Payout: -114.0%
+DQ-09,WARNING,profitandloss,TATAPOWER | Mar 2015,Invalid Dividend Payout: 210.0%
+DQ-09,WARNING,profitandloss,TATASTEEL | Mar 2013,Invalid Dividend Payout: -11.0%
+DQ-09,WARNING,profitandloss,TATASTEEL | Mar 2015,Invalid Dividend Payout: -20.0%
+DQ-09,WARNING,profitandloss,TATASTEEL | Mar 2016,Invalid Dividend Payout: -203.0%
+DQ-09,WARNING,profitandloss,TATASTEEL | Mar 2017,Invalid Dividend Payout: -23.0%
+DQ-09,WARNING,profitandloss,TATASTEEL | Mar 2024,Invalid Dividend Payout: -101.0%
+DQ-09,WARNING,profitandloss,TECHM | Mar 2024,Invalid Dividend Payout: 150.0%
+DQ-09,WARNING,profitandloss,TORNTPHARM | Mar 2022,Invalid Dividend Payout: 105.0%
+DQ-09,WARNING,profitandloss,TRENT | Mar 2013,Invalid Dividend Payout: -87.0%
+DQ-09,WARNING,profitandloss,TRENT | Mar 2014,Invalid Dividend Payout: -125.0%
+DQ-09,WARNING,profitandloss,TRENT | Mar 2021,Invalid Dividend Payout: -15.0%
+DQ-09,WARNING,profitandloss,UNITDSPR | Mar 2013,Invalid Dividend Payout: -31.0%
+DQ-09,WARNING,profitandloss,VEDL | Mar 2015,Invalid Dividend Payout: -8.0%
+DQ-09,WARNING,profitandloss,VEDL | Mar 2016,Invalid Dividend Payout: -8.0%
+DQ-09,WARNING,profitandloss,VEDL | Mar 2020,Invalid Dividend Payout: -22.0%
+DQ-09,WARNING,profitandloss,VEDL | Mar 2023,Invalid Dividend Payout: 357.0%
+DQ-09,WARNING,profitandloss,VEDL | Mar 2024,Invalid Dividend Payout: 259.0%
+DQ-09,WARNING,profitandloss,INDIGO | Mar 2019,Invalid Dividend Payout: 123.0%
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIENSOL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIGREEN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPORTS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ADANIPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AMBUJACEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AMBUJACEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AMBUJACEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AMBUJACEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AMBUJACEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,APOLLOHOSP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,APOLLOHOSP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,APOLLOHOSP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,APOLLOHOSP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ASIANPAINT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ASIANPAINT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ASIANPAINT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ASIANPAINT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ATGL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AXISBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,AXISBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJ-AUTO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJ-AUTO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJ-AUTO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJFINSV,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJFINSV,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJHLDNG,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJAJHLDNG,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJFINANCE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BAJFINANCE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BRITANNIA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,BRITANNIA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CANBK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CANBK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CHOLAFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CHOLAFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CHOLAFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CIPLA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,CIPLA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,COALINDIA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DABUR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DABUR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DLF,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DLF,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DMART,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DRREDDY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DRREDDY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,DRREDDY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,EICHERMOT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,EICHERMOT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GAIL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GAIL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GODREJCP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GODREJCP,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GRASIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,GRASIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HAL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HAVELLS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HAVELLS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HCLTECH,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HCLTECH,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HCLTECH,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HDFCLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HEROMOTOCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HEROMOTOCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HINDALCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HINDALCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HINDUNILVR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,HINDUNILVR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ICICIBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ICICIGI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ICICIPRULI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ICICIPRULI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ICICIPRULI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDIGO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDUSINDBK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INDUSINDBK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INFY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,INFY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IOC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IOC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IOC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IOC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRCTC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,IRFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JIOFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JSWENERGY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JSWENERGY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JSWENERGY,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JSWSTEEL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,JSWSTEEL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,KOTAKBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LICI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LODHA,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,LTIM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,M&M,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,M&M,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,MARUTI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,MARUTI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,MOTHERSON,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,MOTHERSON,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NAUKRI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NAUKRI,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NHPC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NHPC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NTPC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,NTPC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ONGC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ONGC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ONGC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PFC,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PIDILITIND,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PIDILITIND,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PIDILITIND,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PNB,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,PNB,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,POWERGRID,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,POWERGRID,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RECLTD,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RECLTD,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RECLTD,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RELIANCE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RELIANCE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,RELIANCE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBILIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SBIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHREECEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHREECEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHREECEM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHRIRAMFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHRIRAMFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SHRIRAMFIN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SIEMENS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,SIEMENS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATACONSUM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATACONSUM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATAMOTORS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATAMOTORS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATAPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATAPOWER,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATASTEEL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TATASTEEL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TCS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TCS,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TECHM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TECHM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TECHM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TECHM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TITAN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TITAN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TITAN,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TORNTPHARM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TORNTPHARM,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TRENT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TRENT,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TVSMOTOR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,TVSMOTOR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ULTRACEMCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ULTRACEMCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ULTRACEMCO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,UNIONBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,UNIONBANK,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,UNITDSPR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,UNITDSPR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,UNITDSPR,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VBL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VEDL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,VEDL,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,WIPRO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,WIPRO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZOMATO,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZYDUSLIFE,Invalid URL in column 'annual_report'
+DQ-10,WARNING,documents,ZYDUSLIFE,Invalid URL in column 'annual_report'
+DQ-11,WARNING,profitandloss,M&M | Mar 2020,EPS sign inconsistent with Net Profit
+DQ-11,WARNING,profitandloss,NAUKRI | Mar 2015,EPS sign inconsistent with Net Profit
+DQ-11,WARNING,profitandloss,TATAPOWER | Mar 2014,EPS sign inconsistent with Net Profit
+DQ-16,WARNING,companies,INDIGO,Missing Value Found
+DQ-16,WARNING,companies,LTIM,Missing Value Found
+DQ-16,WARNING,companies,TVSMOTOR,Missing Value Found
+DQ-16,WARNING,cashflow,550,Missing Value Found
+DQ-16,WARNING,cashflow,551,Missing Value Found
+DQ-16,WARNING,profitandloss,73,Missing Value Found
+DQ-16,WARNING,profitandloss,86,Missing Value Found
+DQ-16,WARNING,profitandloss,97,Missing Value Found
+DQ-16,WARNING,profitandloss,110,Missing Value Found
+DQ-16,WARNING,profitandloss,119,Missing Value Found
+DQ-16,WARNING,profitandloss,132,Missing Value Found
+DQ-16,WARNING,profitandloss,145,Missing Value Found
+DQ-16,WARNING,profitandloss,158,Missing Value Found
+DQ-16,WARNING,profitandloss,171,Missing Value Found
+DQ-16,WARNING,profitandloss,184,Missing Value Found
+DQ-16,WARNING,profitandloss,197,Missing Value Found
+DQ-16,WARNING,profitandloss,205,Missing Value Found
+DQ-16,WARNING,profitandloss,218,Missing Value Found
+DQ-16,WARNING,profitandloss,231,Missing Value Found
+DQ-16,WARNING,profitandloss,244,Missing Value Found
+DQ-16,WARNING,profitandloss,257,Missing Value Found
+DQ-16,WARNING,profitandloss,268,Missing Value Found
+DQ-16,WARNING,profitandloss,281,Missing Value Found
+DQ-16,WARNING,profitandloss,294,Missing Value Found
+DQ-16,WARNING,profitandloss,307,Missing Value Found
+DQ-16,WARNING,profitandloss,320,Missing Value Found
+DQ-16,WARNING,profitandloss,333,Missing Value Found
+DQ-16,WARNING,profitandloss,346,Missing Value Found
+DQ-16,WARNING,profitandloss,359,Missing Value Found
+DQ-16,WARNING,profitandloss,372,Missing Value Found
+DQ-16,WARNING,profitandloss,385,Missing Value Found
+DQ-16,WARNING,profitandloss,398,Missing Value Found
+DQ-16,WARNING,profitandloss,411,Missing Value Found
+DQ-16,WARNING,profitandloss,424,Missing Value Found
+DQ-16,WARNING,profitandloss,437,Missing Value Found
+DQ-16,WARNING,profitandloss,450,Missing Value Found
+DQ-16,WARNING,profitandloss,463,Missing Value Found
+DQ-16,WARNING,profitandloss,476,Missing Value Found
+DQ-16,WARNING,profitandloss,489,Missing Value Found
+DQ-16,WARNING,profitandloss,502,Missing Value Found
+DQ-16,WARNING,profitandloss,514,Missing Value Found
+DQ-16,WARNING,profitandloss,515,Missing Value Found
+DQ-16,WARNING,profitandloss,528,Missing Value Found
+DQ-16,WARNING,profitandloss,541,Missing Value Found
+DQ-16,WARNING,profitandloss,554,Missing Value Found
+DQ-16,WARNING,profitandloss,567,Missing Value Found
+DQ-16,WARNING,profitandloss,580,Missing Value Found
+DQ-16,WARNING,profitandloss,593,Missing Value Found
+DQ-16,WARNING,profitandloss,605,Missing Value Found
+DQ-16,WARNING,profitandloss,618,Missing Value Found
+DQ-16,WARNING,profitandloss,631,Missing Value Found
+DQ-16,WARNING,profitandloss,644,Missing Value Found
+DQ-16,WARNING,profitandloss,657,Missing Value Found
+DQ-16,WARNING,profitandloss,670,Missing Value Found
+DQ-16,WARNING,profitandloss,709,Missing Value Found
+DQ-16,WARNING,profitandloss,721,Missing Value Found
+DQ-16,WARNING,profitandloss,722,Missing Value Found
+DQ-16,WARNING,profitandloss,735,Missing Value Found
+DQ-16,WARNING,profitandloss,746,Missing Value Found
+DQ-16,WARNING,profitandloss,759,Missing Value Found
+DQ-16,WARNING,profitandloss,772,Missing Value Found
+DQ-16,WARNING,profitandloss,785,Missing Value Found
+DQ-16,WARNING,profitandloss,786,Missing Value Found
+DQ-16,WARNING,profitandloss,788,Missing Value Found
+DQ-16,WARNING,profitandloss,801,Missing Value Found
+DQ-16,WARNING,profitandloss,814,Missing Value Found
+DQ-16,WARNING,profitandloss,827,Missing Value Found
+DQ-16,WARNING,profitandloss,828,Missing Value Found
+DQ-16,WARNING,profitandloss,829,Missing Value Found
+DQ-16,WARNING,profitandloss,834,Missing Value Found
+DQ-16,WARNING,profitandloss,846,Missing Value Found
+DQ-16,WARNING,profitandloss,847,Missing Value Found
+DQ-16,WARNING,profitandloss,860,Missing Value Found
+DQ-16,WARNING,profitandloss,873,Missing Value Found
+DQ-16,WARNING,profitandloss,886,Missing Value Found
+DQ-16,WARNING,profitandloss,899,Missing Value Found
+DQ-16,WARNING,profitandloss,912,Missing Value Found
+DQ-16,WARNING,profitandloss,925,Missing Value Found
+DQ-16,WARNING,profitandloss,938,Missing Value Found
+DQ-16,WARNING,profitandloss,951,Missing Value Found
+DQ-16,WARNING,profitandloss,964,Missing Value Found
+DQ-16,WARNING,profitandloss,977,Missing Value Found
+DQ-16,WARNING,profitandloss,990,Missing Value Found
+DQ-16,WARNING,profitandloss,1003,Missing Value Found
+DQ-16,WARNING,profitandloss,1004,Missing Value Found
+DQ-16,WARNING,profitandloss,1005,Missing Value Found
+DQ-16,WARNING,profitandloss,1006,Missing Value Found
+DQ-16,WARNING,profitandloss,1007,Missing Value Found
+DQ-16,WARNING,profitandloss,1008,Missing Value Found
+DQ-16,WARNING,profitandloss,1009,Missing Value Found
+DQ-16,WARNING,profitandloss,1010,Missing Value Found
+DQ-16,WARNING,profitandloss,1011,Missing Value Found
+DQ-16,WARNING,profitandloss,1012,Missing Value Found
+DQ-16,WARNING,profitandloss,1013,Missing Value Found
+DQ-16,WARNING,profitandloss,1014,Missing Value Found
+DQ-16,WARNING,profitandloss,1015,Missing Value Found
+DQ-16,WARNING,profitandloss,1016,Missing Value Found
+DQ-16,WARNING,profitandloss,1029,Missing Value Found
+DQ-16,WARNING,profitandloss,1042,Missing Value Found
+DQ-16,WARNING,profitandloss,1055,Missing Value Found
+DQ-16,WARNING,profitandloss,1068,Missing Value Found
+DQ-16,WARNING,profitandloss,1081,Missing Value Found
+DQ-16,WARNING,profitandloss,1094,Missing Value Found
+DQ-16,WARNING,profitandloss,1107,Missing Value Found
+DQ-16,WARNING,profitandloss,1108,Missing Value Found
+DQ-16,WARNING,profitandloss,1132,Missing Value Found
+DQ-16,WARNING,profitandloss,1145,Missing Value Found
+DQ-16,WARNING,profitandloss,1158,Missing Value Found
+DQ-16,WARNING,profitandloss,1171,Missing Value Found
+DQ-16,WARNING,profitandloss,1184,Missing Value Found
+DQ-16,WARNING,profitandloss,1197,Missing Value Found
+DQ-16,WARNING,profitandloss,1210,Missing Value Found
+DQ-16,WARNING,profitandloss,1223,Missing Value Found
+DQ-16,WARNING,profitandloss,1236,Missing Value Found
+DQ-16,WARNING,profitandloss,1249,Missing Value Found
+DQ-16,WARNING,profitandloss,1262,Missing Value Found
+DQ-16,WARNING,profitandloss,1275,Missing Value Found
+DQ-16,WARNING,profitandloss,1288,Missing Value Found
+DQ-16,WARNING,profitandloss,1301,Missing Value Found
+DQ-16,WARNING,profitandloss,1314,Missing Value Found
+DQ-16,WARNING,profitandloss,1327,Missing Value Found
+DQ-16,WARNING,profitandloss,1340,Missing Value Found
+DQ-16,WARNING,profitandloss,1348,Missing Value Found
+DQ-16,WARNING,profitandloss,1361,Missing Value Found
+DQ-16,WARNING,profitandloss,1374,Missing Value Found
+DQ-16,WARNING,documents,46,Missing Value Found
+DQ-16,WARNING,documents,47,Missing Value Found
+DQ-16,WARNING,documents,48,Missing Value Found
+DQ-16,WARNING,documents,255,Missing Value Found
+DQ-16,WARNING,documents,256,Missing Value Found
+DQ-16,WARNING,documents,259,Missing Value Found
+DQ-16,WARNING,documents,262,Missing Value Found
+DQ-16,WARNING,documents,266,Missing Value Found
+DQ-16,WARNING,documents,269,Missing Value Found
+DQ-16,WARNING,documents,270,Missing Value Found
+DQ-16,WARNING,documents,271,Missing Value Found
+DQ-16,WARNING,documents,272,Missing Value Found
+DQ-16,WARNING,documents,276,Missing Value Found
+DQ-16,WARNING,documents,279,Missing Value Found
+DQ-16,WARNING,documents,286,Missing Value Found
+DQ-16,WARNING,documents,287,Missing Value Found
+DQ-16,WARNING,documents,288,Missing Value Found
+DQ-16,WARNING,documents,298,Missing Value Found
+DQ-16,WARNING,documents,299,Missing Value Found
+DQ-16,WARNING,documents,300,Missing Value Found
+DQ-16,WARNING,documents,301,Missing Value Found
+DQ-16,WARNING,documents,302,Missing Value Found
+DQ-16,WARNING,documents,303,Missing Value Found
+DQ-16,WARNING,documents,304,Missing Value Found
+DQ-16,WARNING,documents,310,Missing Value Found
+DQ-16,WARNING,documents,311,Missing Value Found
+DQ-16,WARNING,documents,312,Missing Value Found
+DQ-16,WARNING,documents,315,Missing Value Found
+DQ-16,WARNING,documents,316,Missing Value Found
+DQ-16,WARNING,documents,317,Missing Value Found
+DQ-16,WARNING,documents,318,Missing Value Found
+DQ-16,WARNING,documents,319,Missing Value Found
+DQ-16,WARNING,documents,320,Missing Value Found
+DQ-16,WARNING,documents,323,Missing Value Found
+DQ-16,WARNING,documents,326,Missing Value Found
+DQ-16,WARNING,documents,329,Missing Value Found
+DQ-16,WARNING,documents,330,Missing Value Found
+DQ-16,WARNING,documents,335,Missing Value Found
+DQ-16,WARNING,documents,336,Missing Value Found
+DQ-16,WARNING,documents,439,Missing Value Found
+DQ-16,WARNING,documents,440,Missing Value Found
+DQ-16,WARNING,documents,486,Missing Value Found
+DQ-16,WARNING,documents,558,Missing Value Found
+DQ-16,WARNING,documents,831,Missing Value Found
+DQ-16,WARNING,documents,832,Missing Value Found
+DQ-16,WARNING,documents,833,Missing Value Found
+DQ-16,WARNING,documents,848,Missing Value Found
+DQ-16,WARNING,documents,849,Missing Value Found
+DQ-16,WARNING,documents,1043,Missing Value Found
+DQ-16,WARNING,documents,1295,Missing Value Found
+DQ-16,WARNING,documents,1296,Missing Value Found
+DQ-16,WARNING,documents,1297,Missing Value Found
+DQ-16,WARNING,prosandcons,7,Missing Value Found
+DQ-16,WARNING,prosandcons,8,Missing Value Found
+DQ-16,WARNING,prosandcons,9,Missing Value Found
+DQ-16,WARNING,prosandcons,12,Missing Value Found
+DQ-16,WARNING,prosandcons,13,Missing Value Found
+DQ-16,WARNING,prosandcons,16,Missing Value Found
+DQ-16,WARNING,financial_ratios,1,Missing Value Found
+DQ-16,WARNING,financial_ratios,2,Missing Value Found
+DQ-16,WARNING,financial_ratios,3,Missing Value Found
+DQ-16,WARNING,financial_ratios,4,Missing Value Found
+DQ-16,WARNING,financial_ratios,5,Missing Value Found
+DQ-16,WARNING,financial_ratios,24,Missing Value Found
+DQ-16,WARNING,financial_ratios,186,Missing Value Found
+DQ-16,WARNING,financial_ratios,187,Missing Value Found
+DQ-16,WARNING,financial_ratios,188,Missing Value Found
+DQ-16,WARNING,financial_ratios,189,Missing Value Found
+DQ-16,WARNING,financial_ratios,190,Missing Value Found
+DQ-16,WARNING,financial_ratios,191,Missing Value Found
+DQ-16,WARNING,financial_ratios,192,Missing Value Found
+DQ-16,WARNING,financial_ratios,257,Missing Value Found
+DQ-16,WARNING,financial_ratios,306,Missing Value Found
+DQ-16,WARNING,financial_ratios,309,Missing Value Found
+DQ-16,WARNING,financial_ratios,311,Missing Value Found
+DQ-16,WARNING,financial_ratios,435,Missing Value Found
+DQ-16,WARNING,financial_ratios,491,Missing Value Found
+DQ-16,WARNING,financial_ratios,492,Missing Value Found
+DQ-16,WARNING,financial_ratios,553,Missing Value Found
+DQ-16,WARNING,financial_ratios,565,Missing Value Found
+DQ-16,WARNING,financial_ratios,589,Missing Value Found
+DQ-16,WARNING,financial_ratios,590,Missing Value Found
+DQ-16,WARNING,financial_ratios,591,Missing Value Found
+DQ-16,WARNING,financial_ratios,592,Missing Value Found
+DQ-16,WARNING,financial_ratios,597,Missing Value Found
+DQ-16,WARNING,financial_ratios,610,Missing Value Found
+DQ-16,WARNING,financial_ratios,611,Missing Value Found
+DQ-16,WARNING,financial_ratios,653,Missing Value Found
+DQ-16,WARNING,financial_ratios,691,Missing Value Found
+DQ-16,WARNING,financial_ratios,692,Missing Value Found
+DQ-16,WARNING,financial_ratios,693,Missing Value Found
+DQ-16,WARNING,financial_ratios,694,Missing Value Found
+DQ-16,WARNING,financial_ratios,705,Missing Value Found
+DQ-16,WARNING,financial_ratios,850,Missing Value Found
+DQ-16,WARNING,financial_ratios,851,Missing Value Found
+DQ-16,WARNING,financial_ratios,852,Missing Value Found
+DQ-16,WARNING,financial_ratios,853,Missing Value Found
+DQ-16,WARNING,financial_ratios,854,Missing Value Found
+DQ-16,WARNING,financial_ratios,855,Missing Value Found
+DQ-16,WARNING,financial_ratios,856,Missing Value Found
+DQ-16,WARNING,financial_ratios,857,Missing Value Found
+DQ-16,WARNING,financial_ratios,858,Missing Value Found
+DQ-16,WARNING,financial_ratios,859,Missing Value Found
+DQ-16,WARNING,financial_ratios,860,Missing Value Found
+DQ-16,WARNING,financial_ratios,861,Missing Value Found
+DQ-16,WARNING,financial_ratios,862,Missing Value Found
+DQ-16,WARNING,financial_ratios,863,Missing Value Found
+DQ-16,WARNING,financial_ratios,864,Missing Value Found
+DQ-16,WARNING,financial_ratios,865,Missing Value Found
+DQ-16,WARNING,financial_ratios,866,Missing Value Found
+DQ-16,WARNING,financial_ratios,867,Missing Value Found
+DQ-16,WARNING,financial_ratios,868,Missing Value Found
+DQ-16,WARNING,financial_ratios,869,Missing Value Found
+DQ-16,WARNING,financial_ratios,870,Missing Value Found
+DQ-16,WARNING,financial_ratios,871,Missing Value Found
+DQ-16,WARNING,financial_ratios,872,Missing Value Found
+DQ-16,WARNING,financial_ratios,873,Missing Value Found
+DQ-16,WARNING,financial_ratios,874,Missing Value Found
+DQ-16,WARNING,financial_ratios,875,Missing Value Found
+DQ-16,WARNING,financial_ratios,876,Missing Value Found
+DQ-16,WARNING,financial_ratios,877,Missing Value Found
+DQ-16,WARNING,financial_ratios,878,Missing Value Found
+DQ-16,WARNING,financial_ratios,879,Missing Value Found
+DQ-16,WARNING,financial_ratios,880,Missing Value Found
+DQ-16,WARNING,financial_ratios,881,Missing Value Found
+DQ-16,WARNING,financial_ratios,882,Missing Value Found
+DQ-16,WARNING,financial_ratios,883,Missing Value Found
+DQ-16,WARNING,financial_ratios,884,Missing Value Found
+DQ-16,WARNING,financial_ratios,885,Missing Value Found
+DQ-16,WARNING,financial_ratios,886,Missing Value Found
+DQ-16,WARNING,financial_ratios,887,Missing Value Found
+DQ-16,WARNING,financial_ratios,888,Missing Value Found
+DQ-16,WARNING,financial_ratios,889,Missing Value Found
+DQ-16,WARNING,financial_ratios,890,Missing Value Found
+DQ-16,WARNING,financial_ratios,891,Missing Value Found
+DQ-16,WARNING,financial_ratios,892,Missing Value Found
+DQ-16,WARNING,financial_ratios,893,Missing Value Found
+DQ-16,WARNING,financial_ratios,894,Missing Value Found
+DQ-16,WARNING,financial_ratios,895,Missing Value Found
+DQ-16,WARNING,financial_ratios,896,Missing Value Found
+DQ-16,WARNING,financial_ratios,897,Missing Value Found
+DQ-16,WARNING,financial_ratios,898,Missing Value Found
+DQ-16,WARNING,financial_ratios,899,Missing Value Found
+DQ-16,WARNING,financial_ratios,900,Missing Value Found
+DQ-16,WARNING,financial_ratios,901,Missing Value Found
+DQ-16,WARNING,financial_ratios,902,Missing Value Found
+DQ-16,WARNING,financial_ratios,903,Missing Value Found
+DQ-16,WARNING,financial_ratios,904,Missing Value Found
+DQ-16,WARNING,financial_ratios,905,Missing Value Found
+DQ-16,WARNING,financial_ratios,906,Missing Value Found
+DQ-16,WARNING,financial_ratios,907,Missing Value Found
+DQ-16,WARNING,financial_ratios,908,Missing Value Found
+DQ-16,WARNING,financial_ratios,909,Missing Value Found
+DQ-16,WARNING,financial_ratios,965,Missing Value Found
+DQ-16,WARNING,financial_ratios,966,Missing Value Found
+DQ-16,WARNING,financial_ratios,967,Missing Value Found
+DQ-16,WARNING,financial_ratios,993,Missing Value Found

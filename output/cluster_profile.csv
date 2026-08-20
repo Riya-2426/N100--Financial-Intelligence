@@ -1,0 +1,26 @@
+cluster_id,cluster_name,metric,mean,median,company_count
+0,Distressed or Turnaround,return_on_equity_pct,17.7,17.7,50
+0,Distressed or Turnaround,debt_to_equity,0.02,0.02,50
+0,Distressed or Turnaround,revenue_cagr_5yr,9.66,9.88,50
+0,Distressed or Turnaround,fcf_cagr_5yr,9.74,10.4,50
+0,Distressed or Turnaround,operating_profit_margin_pct,21.29,20.91,50
+1,Defensive Quality,return_on_equity_pct,17.7,17.7,14
+1,Defensive Quality,debt_to_equity,0.02,0.02,14
+1,Defensive Quality,revenue_cagr_5yr,12.33,12.91,14
+1,Defensive Quality,fcf_cagr_5yr,21.14,10.03,14
+1,Defensive Quality,operating_profit_margin_pct,78.9,79.31,14
+2,Value Cyclicals,return_on_equity_pct,17.7,17.7,21
+2,Value Cyclicals,debt_to_equity,0.02,0.02,21
+2,Value Cyclicals,revenue_cagr_5yr,19.38,18.36,21
+2,Value Cyclicals,fcf_cagr_5yr,3.87,9.63,21
+2,Value Cyclicals,operating_profit_margin_pct,21.78,20.06,21
+3,Emerging Growth,return_on_equity_pct,17.7,17.7,5
+3,Emerging Growth,debt_to_equity,0.02,0.02,5
+3,Emerging Growth,revenue_cagr_5yr,29.0,29.84,5
+3,Emerging Growth,fcf_cagr_5yr,7.16,13.86,5
+3,Emerging Growth,operating_profit_margin_pct,85.26,89.67,5
+4,High-Quality Compounders,return_on_equity_pct,17.7,17.7,2
+4,High-Quality Compounders,debt_to_equity,0.02,0.02,2
+4,High-Quality Compounders,revenue_cagr_5yr,5.64,5.64,2
+4,High-Quality Compounders,fcf_cagr_5yr,190.19,190.19,2
+4,High-Quality Compounders,operating_profit_margin_pct,51.24,51.24,2

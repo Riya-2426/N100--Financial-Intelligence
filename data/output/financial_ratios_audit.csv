@@ -1,0 +1,2 @@
+table,source,source_rows,output_rows,rejected_rows,status,timestamp
+financial_ratios,profitandloss + balancesheet + cashflow,1263,1263,0,SUCCESS,2026-08-20 20:30:31

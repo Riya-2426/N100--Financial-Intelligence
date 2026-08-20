@@ -1,0 +1,86 @@
+company_id,company_name,year,free_cash_flow_cr,market_cap_crore,enterprise_value_crore,fcf_yield_pct,pe_ratio,pb_ratio,ev_ebitda,dividend_yield_pct,composite_quality_score,valuation_flag,valuation_reason
+ABB,Abbott India Ltd,2024,797.0,1536236.24,1619349.16,0.051880041574855706,75.58,4.48,12.63,0.96,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ADANIENSOL,Adani Energy Solutions Ltd,2024,1095.0,348517.36,439276.19,0.3141880794689826,58.5,9.05,14.83,1.65,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ADANIENT,Adani Enterprises Ltd,2024,-8455.0,187927.97,191237.75,-4.499064189327432,58.87,10.41,33.01,0.83,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ADANIGREEN,Adani Green Energy Ltd,2024,-13347.0,510512.78,491878.9,-2.61443014217979,45.26,6.24,21.78,0.89,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ADANIPORTS,Adani Ports & Special Economic Zone Ltd,2024,8250.0,675598.01,611165.74,1.2211403642233938,48.9,2.31,31.76,1.16,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ADANIPOWER,Adani Power Ltd,2024,17651.0,1372183.55,1357949.64,1.2863439442922924,44.57,9.91,24.76,1.65,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+AMBUJACEM,Ambuja Cements Ltd,2024,-3295.0,1281411.04,1198290.68,-0.25713841204302407,55.62,9.21,27.67,3.1,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+APOLLOHOSP,Apollo Hospitals Chain of Indian private hospitals,2024,383.0,1905622.43,2433382.94,0.0200984200212211,47.72,7.68,16.74,3.22,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ASIANPAINT,Asian Paints Indian Multi-National Paint and Coating Manufacturing Company,2024,3556.0,2126725.18,2475080.63,0.16720543083991699,73.37,3.9,23.94,2.42,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+DMART,Avenue Supermarts Ltd,2024,278.0,3053088.97,3624591.94,0.00910553222430331,72.53,11.71,36.84,1.94,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+AXISBANK,Axis Bank Ltd,2024,-14556.0,948868.63,929130.29,-1.5340374357196316,38.14,4.66,16.87,2.32,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BAJAJ-AUTO,Bajaj Auto Ltd,2024,6486.0,653817.3,679803.97,0.992020247858232,29.91,9.83,20.14,3.59,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BAJFINANCE,Bajaj Finance Ltd,2024,-79931.0,2473271.58,2632574.41,-3.2317922805711454,69.2,4.11,15.96,0.27,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BAJAJFINSV,Bajaj Finserv Ltd,2024,-79634.0,1905112.17,1807796.2,-4.180016339930263,15.07,6.08,39.72,2.56,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BAJAJHLDNG,Bajaj Holdings & Investment Ltd,2024,1469.0,2191568.13,2726439.01,0.06702962960133939,37.73,9.38,27.47,3.37,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BANKBARODA,Bank of Baroda,2024,-7559.0,590971.02,656699.32,-1.279081332956056,16.89,4.15,24.7,2.62,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BEL,Bharat Electronics Ltd,2024,-1265.0,1354781.06,1259877.04,-0.09337302073000636,17.89,9.22,23.14,0.76,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BHEL,Bharat Heavy Electricals Limited,2024,-2382.0,540053.85,682460.17,-0.4410671269170658,29.8,11.43,21.59,4.04,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BPCL,Bharat Petroleum Corporation Ltd,2024,25415.0,468662.13,606487.07,5.422883218663305,68.15,0.72,26.59,1.15,8,Discount,High FCF yield indicates relatively attractive valuation.
+BHARTIARTL,Bharti Airtel Ltd,2024,27809.0,378605.83,429972.49,7.345106122639473,63.78,6.28,39.71,1.02,4,Discount,High FCF yield indicates relatively attractive valuation.
+BOSCHLTD,Bosch Ltd,2024,1536.0,2599556.05,2628370.51,0.05908701218425355,58.43,6.47,16.07,4.23,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+BRITANNIA,Britannia Industries Ltd,2024,3050.0,324745.74,376568.58,0.9391963078561093,63.91,4.26,33.95,1.88,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,2024,-38538.0,971931.96,1024979.49,-3.9650923712808046,16.79,10.36,13.52,2.83,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+CIPLA,Cipla Ltd,2024,1152.0,439803.15,562931.78,0.26193536813003726,59.75,5.93,33.7,0.12,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+DLF,DLF Ltd,2024,1010.0,1381712.03,1248409.43,0.07309772065891328,46.26,14.32,10.41,2.58,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+DABUR,Dabur India Ltd,2024,1042.0,56521.84,67755.32,1.8435351715372323,50.95,13.59,12.02,3.42,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+DIVISLAB,Divis Laboratories Ltd,2024,992.0,1615028.67,1501836.03,0.061423058204904804,69.95,12.34,31.81,1.39,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+DRREDDY,Dr Reddys Laboratories Ltd,2024,509.0,2441803.28,2725256.67,0.020845250072724943,11.73,10.19,14.56,0.09,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+EICHERMOT,Eicher Motors Ltd,2024,890.0,222391.83,234358.89,0.4001945575069012,15.62,13.61,19.29,4.41,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+GAIL,GAIL (India) Ltd,2024,4360.0,1531867.57,1613856.89,0.28461990353382827,25.84,9.54,33.07,0.31,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+GODREJCP,Godrej Consumer Products Ltd,2024,-1365.0,1327797.2,1350416.57,-0.10280184353453976,33.59,8.07,23.55,3.09,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+GRASIM,Grasim Industries Ltd,2024,-33833.0,478951.82,601673.21,-7.063967310949983,79.35,5.68,15.23,0.98,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HDFCLIFE,HDFC Life Insurance Company Ltd,2024,-2893.0,47027.6,42921.31,-6.151706657367163,50.59,11.28,31.63,3.22,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HAVELLS,Havells India Ltd,2024,335.0,2521508.87,2620805.22,0.013285695877801929,45.41,14.08,30.73,2.6,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HEROMOTOCO,Hero MotoCorp Ltd,2024,3095.0,1593400.88,1475343.49,0.19423862750722218,53.86,12.6,28.27,1.91,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HINDALCO,Hindalco Industries Ltd,2024,9789.0,722281.1,656285.92,1.355289512628809,56.45,9.32,27.63,0.98,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HAL,Hindustan Aeronautics Ltd,2024,1814.0,2643616.86,3140281.78,0.06861811283803056,71.89,3.65,8.76,2.77,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+HINDUNILVR,Hindustan Unilever Ltd,2024,10145.0,548890.59,587463.38,1.8482736240750641,34.51,11.88,7.52,4.32,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ICICIBANK,ICICI Bank Ltd,2024,12547.0,1319221.86,1598760.1,0.9510909711578005,25.76,6.2,38.28,3.43,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ICICIGI,ICICI Lombard General Insurance Company Ltd,2024,486.0,1271789.21,1382030.89,0.03821387979852416,49.0,7.86,36.96,3.46,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,2024,105.0,1596987.55,2014403.87,0.006574879059013327,20.83,12.38,22.57,0.35,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ITC,ITC Ltd,2024,18742.0,332245.58,369131.93,5.641008076014133,47.85,3.24,17.19,4.26,8,Discount,High FCF yield indicates relatively attractive valuation.
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,2024,667.0,1258520.29,1473943.68,0.05299874823631171,60.44,5.74,32.47,1.08,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+IRFC,Indian Railway Finance Corporation Ltd,2024,7906.0,2618348.58,2449260.08,0.3019460457018293,9.81,3.91,16.66,2.82,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+INDUSINDBK,IndusInd Bank Ltd,2024,-17468.0,1807433.12,1674611.06,-0.9664534641259643,8.99,3.7,28.79,1.42,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+NAUKRI,Info Edge (India) Ltd,2024,-150.0,563824.44,544283.76,-0.026604025891463663,32.88,8.33,11.87,4.29,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+INFY,Infosys Ltd,2024,20117.0,1112279.92,1372029.68,1.808627454139422,35.99,8.97,36.7,4.1,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+INDIGO,Interglobe Aviation Ltd,2024,9424.0,1040632.92,1061542.29,0.9056027172386589,76.23,7.87,24.64,4.27,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+JSWENERGY,JSW Energy Ltd,2024,-1963.0,110870.53,124622.6,-1.7705336124937798,24.79,9.88,35.95,1.25,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+JSWSTEEL,JSW Steel Ltd,2024,-2389.0,2612646.38,3187328.18,-0.09143985264473488,69.27,4.37,35.49,2.94,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+JINDALSTEL,Jindal Steel & Power Ltd,2024,-2336.0,396587.97,478682.44,-0.5890244225007633,77.64,5.73,20.22,1.9,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+JIOFIN,Jio Financial Services Ltd,2024,763.0,1401774.99,1814281.53,0.054430989669747215,34.24,9.91,26.41,3.09,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+KOTAKBANK,Kotak Mahindra Bank Ltd,2024,6766.0,430223.52,548886.13,1.5726708758275234,32.9,1.15,15.52,1.51,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+LTIM,LTIMindtree Ltd,2024,1752.0,1347046.9,1647384.23,0.13006228662120078,64.52,2.38,18.9,4.43,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+LT,Larsen & Toubro Ltd,2024,20445.0,1124597.5,1097873.76,1.8179837675257147,30.8,2.48,16.63,1.26,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+LICI,Life Insurance Corporation of India,2024,853.0,183583.67,205478.22,0.46463827637828564,30.67,8.1,12.21,3.77,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+LODHA,Macrotech Developers Ltd,2024,-435.0,1209919.99,1301112.44,-0.03595279056427525,51.95,7.65,34.33,4.05,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+M&M,Mahindra & Mahindra Ltd,2024,-11245.0,4173085.48,3837414.39,-0.2694648852484086,14.22,0.81,29.08,2.37,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+MARUTI,Maruti Suzuki India Ltd,2024,4936.0,1503863.63,1891991.87,0.3282212496887102,20.78,8.26,29.97,1.78,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+NHPC,NHPC Ltd,2024,970.0,1740404.25,2103124.81,0.05573417784977254,71.17,13.74,18.26,1.68,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+NTPC,NTPC Ltd,2024,8644.0,907823.11,1142814.16,0.9521678733206076,30.8,5.24,37.12,0.06,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+NESTLEIND,Nestle India Ltd,2024,2938.0,1677775.19,1677279.88,0.17511285287273798,54.96,14.34,15.49,3.85,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+ONGC,Oil & Natural Gas Corpn Ltd,2024,42060.0,390111.05,499988.49,10.781545408672736,18.15,10.36,11.72,1.11,8,Discount,High FCF yield indicates relatively attractive valuation.
+PIDILITIND,Pidilite Industries Ltd,2024,955.0,162274.18,165749.2,0.588510137595519,36.12,12.3,5.36,1.01,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+PFC,Power Finance Corporation Ltd,2024,-101229.0,2011885.81,2014246.29,-5.031547988302576,35.6,6.59,15.67,0.42,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+POWERGRID,Power Grid Corporation of India Ltd,2024,24176.0,372584.24,410018.95,6.488733930345523,64.39,5.1,23.07,3.09,8,Discount,High FCF yield indicates relatively attractive valuation.
+PNB,Punjab National Bank,2024,-29445.0,1825925.6,2365495.49,-1.6126067787208855,19.29,10.91,23.64,1.32,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+RECLTD,REC Ltd,2024,-59554.0,291917.42,315256.49,-20.40097504287343,31.49,4.59,23.95,2.18,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+RELIANCE,Reliance Industries Ltd,2024,45207.0,432472.71,545039.37,10.453145124463461,58.34,3.25,24.96,4.21,6,Discount,High FCF yield indicates relatively attractive valuation.
+SBILIFE,SBI Life Insurance Company Ltd,2024,-2099.0,886097.71,1097553.71,-0.23688132542403253,69.98,9.48,31.04,1.62,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+MOTHERSON,Samvardhana Motherson International Ltd,2024,925.0,146151.16,161406.34,0.6329063689949501,9.54,2.38,33.39,2.18,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+SHREECEM,Shree Cement Ltd,2024,1929.0,3154358.33,2911084.5,0.06115348347250073,25.87,1.21,26.58,3.2,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+SHRIRAMFIN,Shriram Finance Ltd,2024,-31359.0,868933.47,1098024.4,-3.608906905151208,68.53,7.91,28.82,1.86,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+SIEMENS,Siemens Ltd,2024,1168.0,1191331.95,1268446.56,0.09804152402695152,33.32,9.25,30.88,3.69,8,Caution,Low FCF yield may indicate a relatively expensive valuation.
+SBIN,State Bank of India,2024,18156.0,2400436.05,2686824.35,0.7563625783740417,54.93,2.72,21.53,0.42,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+SUNPHARMA,Sun Pharmaceuticals Industries Ltd,2024,11372.0,1339586.09,1264175.16,0.8489189373413096,37.9,6.71,21.41,3.88,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TVSMOTOR,TVS Motor Company Ltd,2024,-2254.0,266591.41,334973.15,-0.8454886074536311,46.1,5.62,7.1,3.07,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TCS,Tata Consultancy Services Ltd,2024,50429.0,461188.15,542230.13,10.934582772779395,78.69,6.08,29.94,1.62,8,Discount,High FCF yield indicates relatively attractive valuation.
+TATACONSUM,Tata Consumer Products Ltd,2024,26.0,350543.35,387549.77,0.007417056977403794,54.79,7.14,24.84,1.87,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TATAPOWER,Tata Power Company Ltd,2024,3569.0,1647269.48,1925345.06,0.2166615750083587,14.5,3.48,12.02,0.49,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TATASTEEL,Tata Steel Ltd,2024,6048.0,369110.65,402972.23,1.6385330523516455,48.97,9.23,38.87,1.0,2,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TECHM,Tech Mahindra Ltd,2024,5058.0,3021095.64,3131058.36,0.16742270363873682,57.4,7.43,7.85,0.64,6,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TITAN,Titan Company Ltd,2024,1506.0,1793769.72,2116401.21,0.0839572651499547,10.13,10.51,21.0,3.1,4,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TORNTPHARM,Torrent Pharmaceuticals Ltd,2024,3106.0,1870170.39,2275967.43,0.1660811237632738,46.4,6.43,27.93,1.22,10,Caution,Low FCF yield may indicate a relatively expensive valuation.
+TRENT,Trent Ltd,2024,841.0,571322.04,566293.08,0.14720244295143942,8.65,11.82,34.65,3.46,8,Caution,Low FCF yield may indicate a relatively expensive valuation.

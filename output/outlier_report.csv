@@ -1,0 +1,3 @@
+company_id,broad_sector,metric,value,sector_mean,sector_std,z_score,issue
+GAIL,Energy,interest_coverage,26.84,7.3193,6.3533,3.0725,Z-score > 3
+BAJAJHLDNG,Financials,interest_coverage,3804.5,164.0895,977.5473,3.724,Z-score > 3
